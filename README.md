@@ -1,4 +1,3 @@
-
 # Hi, I'm Shantanu Kasale 👋
 
 ## 🚀 About Me
